@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+#consultation-steps li > span.absolute {
+  transform-origin: top center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    #consultation-steps li {
+      view-timeline-name: --consultation-step;
+      view-timeline-axis: block;
+    }
+
+    #consultation-steps li > span.absolute {
+      animation: consultation-line-draw 1s linear both;
+      animation-timeline: --consultation-step;
+      animation-range: entry 10% entry 100%;
+    }
+  }
+}
+
+@keyframes consultation-line-draw {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
