@@ -11,7 +11,7 @@ export type Branch = {
 export const BRANCHES: Branch[] = [
   {
     name: "Choolaimedu",
-    phone: "7550023030",
+    phone: "9840050023",
     mapUrl: "https://share.google/GFBd31H2JFJHb70lX",
     open: true,
   },
